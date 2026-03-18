@@ -3,7 +3,7 @@
 > Java Backend Learner | CS Student | A little Frontend & UI Design
 
 我是 **LXHNeko（LXH Cat）**，一名持续成长的计科专业学生。  
-目前主要学习 **Java 后端开发**，也喜欢做一些 **前端界面设计 / UI 视觉 / 项目**。  
+目前主要学习 **Java 后端开发**，也喜欢做一些 **平面设计(eg: 海报、门票、卡片等) / UI 视觉 / 项目**。  
 
 - 🌱 目前在学：Spring Boot / MyBatis / Redis / MySQL / Docker / ...
 - 💻 主要方向：Java 后端
